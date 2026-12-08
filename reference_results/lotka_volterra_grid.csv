@@ -1,0 +1,109 @@
+dt,noise,method,support_rate,median_error
+0.02,0.0,finite difference,1.00,9.018e-05
+0.02,0.0,Savitzky-Golay,1.00,1.959e-04
+0.02,0.0,smoothing spline,1.00,7.701e-06
+0.02,0.01,finite difference,1.00,1.787e-03
+0.02,0.01,Savitzky-Golay,1.00,6.416e-04
+0.02,0.01,smoothing spline,1.00,6.215e-04
+0.02,0.02,finite difference,1.00,3.702e-03
+0.02,0.02,Savitzky-Golay,1.00,1.209e-03
+0.02,0.02,smoothing spline,1.00,1.296e-03
+0.02,0.05,finite difference,1.00,1.046e-02
+0.02,0.05,Savitzky-Golay,1.00,3.135e-03
+0.02,0.05,smoothing spline,1.00,3.449e-03
+0.02,0.1,finite difference,0.30,1.009e+00
+0.02,0.1,Savitzky-Golay,1.00,6.570e-03
+0.02,0.1,smoothing spline,1.00,6.781e-03
+0.02,0.2,finite difference,0.00,1.157e+00
+0.02,0.2,Savitzky-Golay,0.90,1.417e-02
+0.02,0.2,smoothing spline,0.90,1.336e-02
+0.05,0.0,finite difference,1.00,5.578e-04
+0.05,0.0,Savitzky-Golay,1.00,2.188e-04
+0.05,0.0,smoothing spline,1.00,1.462e-05
+0.05,0.01,finite difference,1.00,1.866e-03
+0.05,0.01,Savitzky-Golay,1.00,7.989e-04
+0.05,0.01,smoothing spline,1.00,1.012e-03
+0.05,0.02,finite difference,1.00,3.718e-03
+0.05,0.02,Savitzky-Golay,1.00,1.625e-03
+0.05,0.02,smoothing spline,1.00,2.140e-03
+0.05,0.05,finite difference,0.90,9.957e-03
+0.05,0.05,Savitzky-Golay,1.00,4.168e-03
+0.05,0.05,smoothing spline,1.00,5.458e-03
+0.05,0.1,finite difference,0.50,1.075e-01
+0.05,0.1,Savitzky-Golay,1.00,8.526e-03
+0.05,0.1,smoothing spline,0.90,1.075e-02
+0.05,0.2,finite difference,0.10,3.003e-01
+0.05,0.2,Savitzky-Golay,0.70,2.191e-02
+0.05,0.2,smoothing spline,0.40,2.661e-01
+0.1,0.0,finite difference,1.00,2.192e-03
+0.1,0.0,Savitzky-Golay,1.00,2.678e-04
+0.1,0.0,smoothing spline,1.00,4.056e-05
+0.1,0.01,finite difference,1.00,3.193e-03
+0.1,0.01,Savitzky-Golay,1.00,1.051e-03
+0.1,0.01,smoothing spline,1.00,1.285e-03
+0.1,0.02,finite difference,1.00,4.446e-03
+0.1,0.02,Savitzky-Golay,1.00,2.141e-03
+0.1,0.02,smoothing spline,1.00,2.811e-03
+0.1,0.05,finite difference,1.00,9.417e-03
+0.1,0.05,Savitzky-Golay,1.00,5.604e-03
+0.1,0.05,smoothing spline,1.00,7.385e-03
+0.1,0.1,finite difference,0.80,2.136e-02
+0.1,0.1,Savitzky-Golay,0.80,1.203e-02
+0.1,0.1,smoothing spline,0.80,1.340e-02
+0.1,0.2,finite difference,0.30,3.189e-01
+0.1,0.2,Savitzky-Golay,0.40,1.297e-01
+0.1,0.2,smoothing spline,0.40,2.506e-01
+0.2,0.0,finite difference,1.00,8.466e-03
+0.2,0.0,Savitzky-Golay,1.00,4.589e-04
+0.2,0.0,smoothing spline,1.00,1.005e-04
+0.2,0.01,finite difference,1.00,8.510e-03
+0.2,0.01,Savitzky-Golay,1.00,1.379e-03
+0.2,0.01,smoothing spline,1.00,1.971e-03
+0.2,0.02,finite difference,1.00,9.182e-03
+0.2,0.02,Savitzky-Golay,1.00,3.209e-03
+0.2,0.02,smoothing spline,1.00,4.316e-03
+0.2,0.05,finite difference,0.90,1.486e-02
+0.2,0.05,Savitzky-Golay,1.00,7.776e-03
+0.2,0.05,smoothing spline,0.90,1.082e-02
+0.2,0.1,finite difference,0.80,2.733e-02
+0.2,0.1,Savitzky-Golay,0.70,2.094e-02
+0.2,0.1,smoothing spline,0.40,2.392e-01
+0.2,0.2,finite difference,0.20,4.540e-01
+0.2,0.2,Savitzky-Golay,0.20,4.306e-01
+0.2,0.2,smoothing spline,0.10,1.387e+00
+0.5,0.0,finite difference,0.00,3.178e-01
+0.5,0.0,Savitzky-Golay,1.00,1.282e-02
+0.5,0.0,smoothing spline,1.00,2.671e-03
+0.5,0.01,finite difference,0.00,3.261e-01
+0.5,0.01,Savitzky-Golay,1.00,1.182e-02
+0.5,0.01,smoothing spline,1.00,3.555e-03
+0.5,0.02,finite difference,0.10,3.287e-01
+0.5,0.02,Savitzky-Golay,1.00,1.095e-02
+0.5,0.02,smoothing spline,1.00,6.128e-03
+0.5,0.05,finite difference,0.30,3.481e-01
+0.5,0.05,Savitzky-Golay,0.80,9.628e-03
+0.5,0.05,smoothing spline,0.90,1.289e-02
+0.5,0.1,finite difference,0.30,3.876e-01
+0.5,0.1,Savitzky-Golay,0.60,2.299e-02
+0.5,0.1,smoothing spline,0.40,3.810e-01
+0.5,0.2,finite difference,0.10,5.440e-01
+0.5,0.2,Savitzky-Golay,0.10,7.983e-01
+0.5,0.2,smoothing spline,0.10,7.759e-01
+1.0,0.0,finite difference,0.00,2.218e+00
+1.0,0.0,Savitzky-Golay,0.00,2.840e+00
+1.0,0.0,smoothing spline,0.00,3.502e+00
+1.0,0.01,finite difference,0.00,2.080e+00
+1.0,0.01,Savitzky-Golay,0.00,2.862e+00
+1.0,0.01,smoothing spline,0.00,3.437e+00
+1.0,0.02,finite difference,0.00,1.796e+00
+1.0,0.02,Savitzky-Golay,0.00,2.874e+00
+1.0,0.02,smoothing spline,0.00,3.292e+00
+1.0,0.05,finite difference,0.00,1.218e+00
+1.0,0.05,Savitzky-Golay,0.00,2.845e+00
+1.0,0.05,smoothing spline,0.00,2.587e+00
+1.0,0.1,finite difference,0.20,1.170e+00
+1.0,0.1,Savitzky-Golay,0.00,2.605e+00
+1.0,0.1,smoothing spline,0.00,1.180e+00
+1.0,0.2,finite difference,0.00,1.330e+00
+1.0,0.2,Savitzky-Golay,0.00,1.619e+00
+1.0,0.2,smoothing spline,0.00,7.806e-01

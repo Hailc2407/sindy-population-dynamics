@@ -1,0 +1,36 @@
+{
+  "design": "below",
+  "noise": 0.02,
+  "seed": 0,
+  "K_train": [
+    2.0,
+    2.5
+  ],
+  "h_selected": 0.981373,
+  "K_H_true": 3.0,
+  "K_H": {
+    "true model": 3.0,
+    "learned, rational library": 3.025185,
+    "learned, polynomial library": null
+  },
+  "period_at_K_cycle": {
+    "true model": 27.1073,
+    "learned, rational library": 26.9151,
+    "learned, polynomial library": null
+  },
+  "K_cycle": 4.0,
+  "equations": {
+    "true model": [
+      "x' = +1 x -1 k x^2 -1 x y/(1+1x)",
+      "y' = -0.25 y +0.5 x y/(1+1x)"
+    ],
+    "learned, rational library": [
+      "x' = +0.9828 x -0.9821 k x^2 -0.9736 x y/(1+0.981373x)",
+      "y' = -0.2499 y +0.4942 x y/(1+0.981373x)"
+    ],
+    "learned, polynomial library": [
+      "x' = +0.1803 -0.1728 y +1.025 x^2 -0.2498 x^3 -0.2913 x^2 y -0.3418 k +1.962 k x +0.2811 k y -3.007 k x^2 -1.411 k x y +0.4648 k x^3 +1.063 k x^2 y",
+      "y' = +0.1115 x -0.113 y -0.2339 k x -0.2607 k y +0.7024 k x y -0.199 k x^2 y"
+    ]
+  }
+}

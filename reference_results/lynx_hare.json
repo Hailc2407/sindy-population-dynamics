@@ -1,0 +1,53 @@
+{
+  "sindy": {
+    "alpha": 0.5696,
+    "beta": 0.02479,
+    "gamma": 0.8904,
+    "delta": 0.0244,
+    "initial_state": [
+      29.946,
+      4.0
+    ],
+    "rms_residual": 8.113,
+    "period": 10.003,
+    "linearised_period": 8.823,
+    "equilibrium": [
+      36.5,
+      22.98
+    ]
+  },
+  "trajectory_least_squares": {
+    "alpha": 0.4812,
+    "beta": 0.02483,
+    "gamma": 0.926,
+    "delta": 0.02753,
+    "initial_state": [
+      34.914,
+      3.862
+    ],
+    "rms_residual": 3.763,
+    "period": 10.405,
+    "linearised_period": 9.413,
+    "equilibrium": [
+      33.63,
+      19.38
+    ]
+  },
+  "sindy_degree2": {
+    "threshold": 0.02,
+    "equations": [
+      "x' = -1.827 +0.6143 x -0.0263 x y",
+      "y' = +2.014 -0.03041 x -0.9614 y +0.02616 x y"
+    ]
+  },
+  "observed_maxima": {
+    "hare": [
+      1903,
+      1913
+    ],
+    "lynx": [
+      1904,
+      1915
+    ]
+  }
+}
